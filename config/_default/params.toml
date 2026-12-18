@@ -1,8 +1,8 @@
 # ── Brand / SEO defaults ────────────────────────────────────────────────────
-description = "Thoughtful gift guides and ideas — faith, funny, personalized, and meaningful gifts you can buy today on Etsy."
+description = "Printable handwriting workbooks, journals, coloring pages and learning packs — instant downloads on Etsy — plus practical gift guides."
 tagline = "Gift ideas worth giving."
 author = "MesmerDesign"
-keywords = ["gift ideas", "gift guides", "Etsy gifts", "personalized gifts", "Christian gifts"]
+keywords = ["handwriting practice sheets", "printable workbooks", "printable journals", "coloring pages", "gift guides"]
 
 # Brand colors (deep maroon primary). Used by assets/css/main.css via :root vars.
 brandColor = "#750303"

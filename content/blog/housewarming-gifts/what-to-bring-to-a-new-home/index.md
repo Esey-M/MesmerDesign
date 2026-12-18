@@ -9,7 +9,7 @@ author: "The MesmerDesign Team"
 themes: [home-decor, cozy]
 recipients: [her, him, friend, coworker]
 occasions: [housewarming]
-product_types: [poster, mug]
+product_types: [poster]
 keywords: ["housewarming gifts", "hostess gift ideas", "what to bring to a housewarming", "new home gift ideas", "first apartment gift", "gifts for new homeowners"]
 faq:
   - q: "What's a good housewarming gift?"
@@ -46,9 +46,9 @@ And on plants: **bring the pot, not the plant.** A plant is a living obligation 
 
 ## Something for the wall
 
-{{< product-grid ids="lion-king-oil-painting-poster, god-is-within-poster" >}}
+{{< product-grid ids="whats-the-best-that-could-happen-print" >}}
 
-Art is the riskiest housewarming gift — you're guessing at taste in a home you've barely seen. If you go there, go with something they've already reacted to, and read our [framing guide](/blog/framing-and-display/how-to-frame-an-art-print/) so they aren't handed a rolled tube and a chore.
+Art is the riskiest housewarming gift — you're guessing at taste in a home you've barely seen. A cheerful printable is the low-risk version — they print it at whatever size suits the wall — and read our [framing guide](/blog/framing-and-display/how-to-frame-an-art-print/) so they aren't handed a rolled tube and a chore.
 
 {{< faq >}}
 

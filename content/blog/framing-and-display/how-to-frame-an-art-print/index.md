@@ -73,17 +73,14 @@ a fraction of a frame. They suit prints you plan to swap seasonally.
 
 ## Prints worth framing properly
 
-{{< product-grid ids="lion-king-oil-painting-poster, black-cat-king-poster, leopard-oil-painting-poster" >}}
+{{< product-grid ids="whats-the-best-that-could-happen-print" >}}
 
-These are digital oil paintings with visible palette-knife texture, printed on museum-grade
-matte paper. Matte is the right call for framing — it doesn't fight with the glass the way a
-gloss finish does, and the brushwork reads properly under a mat.
-
-For a custom pet portrait, the same rules apply, with one addition: go one size larger than you
-think. Portraits reward scale.
+A printable gives you the most control: print it on matte paper at exactly the frame size you
+bought. Matte is the right call for framing — it doesn't fight with the glass the way a gloss
+finish does.
 
 Framing a printable instead? Our [printing and craft supplies guide](/blog/craft-and-print-supplies/best-paper-for-printables/) covers which paper to print it on first.
 
 {{< faq >}}
 
-{{< cta id="custom-dog-portrait-poster" text="Turn a photo into a portrait" >}}
+{{< cta id="whats-the-best-that-could-happen-print" text="Get the printable" >}}

@@ -27,22 +27,6 @@
     group = "By recipient"
 
 [[main]]
-  name = "Teacher"
-  pageRef = "/blog/teacher-appreciation-gifts"
-  parent = "gift-guides"
-  weight = 12
-  [main.params]
-    group = "By recipient"
-
-[[main]]
-  name = "Business"
-  pageRef = "/blog/business-gifts"
-  parent = "gift-guides"
-  weight = 13
-  [main.params]
-    group = "By recipient"
-
-[[main]]
   name = "For Kids"
   pageRef = "/blog/kids-printables"
   parent = "gift-guides"
@@ -51,52 +35,12 @@
     group = "By recipient"
 
 [[main]]
-  name = "Christmas"
-  pageRef = "/blog/christmas-gifts"
-  parent = "gift-guides"
-  weight = 20
-  [main.params]
-    group = "By occasion"
-
-[[main]]
-  name = "Graduation"
-  pageRef = "/blog/graduation-gifts"
-  parent = "gift-guides"
-  weight = 21
-  [main.params]
-    group = "By occasion"
-
-[[main]]
-  name = "New Job"
-  pageRef = "/blog/new-job-gifts"
-  parent = "gift-guides"
-  weight = 22
-  [main.params]
-    group = "By occasion"
-
-[[main]]
   name = "Baby Shower"
   pageRef = "/blog/party-printables"
   parent = "gift-guides"
   weight = 23
   [main.params]
     group = "By occasion"
-
-[[main]]
-  name = "Christian"
-  pageRef = "/blog/christian-gifts"
-  parent = "gift-guides"
-  weight = 30
-  [main.params]
-    group = "By style"
-
-[[main]]
-  name = "Puzzles"
-  pageRef = "/blog/jigsaw-puzzle-gifts"
-  parent = "gift-guides"
-  weight = 31
-  [main.params]
-    group = "By style"
 
 [[main]]
   name = "Handwriting"
@@ -185,8 +129,8 @@
   weight = 20
 
 [[main]]
-  name = "Pet Portraits"
-  pageRef = "/blog/custom-pet-portraits"
+  name = "Handwriting"
+  pageRef = "/blog/handwriting-practice"
   weight = 25
 
 [[main]]

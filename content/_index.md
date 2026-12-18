@@ -1,5 +1,5 @@
 ---
 title: "Gift ideas worth giving"
-intro: "Give something they'll never forget. Thoughtfully chosen, made-to-order gifts for every person and occasion — order today on Etsy."
-description: "MesmerDesign publishes thoughtful gift guides — faith, funny, personalized, teacher, and business gifts — every pick available made-to-order on Etsy."
+intro: "Printable handwriting workbooks, journals, coloring pages and learning packs — instant downloads you can print at home, as many times as you like."
+description: "MesmerDesign makes printable handwriting practice workbooks, journals, coloring pages and kids' learning packs — instant digital downloads on Etsy, plus gift guides."
 ---

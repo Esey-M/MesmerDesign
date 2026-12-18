@@ -2,7 +2,7 @@
 <section class="hero{{ with site.Params.heroImage }} hero--split{{ end }}">
   <div class="container">
     <div class="hero-copy">
-      <span class="eyebrow">Made-to-order · Ships worldwide</span>
+      <span class="eyebrow">Instant download · Print at home</span>
       <h1>{{ .Title | default "Gift ideas worth giving" }}</h1>
       <p>{{ .Params.intro | default site.Params.description }}</p>
       <div class="hero-cta">
@@ -12,7 +12,7 @@
       <div class="gift-finder">
         <span class="gift-finder-label">Find a gift for…</span>
         <div class="gift-finder-chips">
-          {{ $picks := slice "For Him" "For Her" "Christian" "Teacher" "Christmas" "Graduation" "New Job" }}
+          {{ $picks := slice "For Him" "For Her" "For Kids" "Baby Shower" "Stocking Stuffers" "Cozy Gifts" "Print Supplies" }}
           {{ range site.Menus.main }}
             {{ if in $picks .Name }}<a class="chip" href="{{ .PageRef | default .URL | relURL }}">{{ .Name }}</a>{{ end }}
           {{ end }}

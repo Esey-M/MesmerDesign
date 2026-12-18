@@ -9,7 +9,7 @@ author: "The MesmerDesign Team"
 themes: [cozy, mental-health]
 recipients: [her, him, mom, friend]
 occasions: [christmas, birthday]
-product_types: [mug]
+product_types: [printable]
 keywords: ["cozy gifts", "gifts for someone who has everything", "comfort gift ideas", "hygge gifts", "warm gifts winter", "self care gifts"]
 faq:
   - q: "What do you buy someone who has everything?"
@@ -42,9 +42,9 @@ Thick socks are the opposite: no risk, no sizing anxiety, and reliably worn to d
 
 A **mug warmer** is the sleeper pick here. It solves a small daily irritation — coffee going cold during a long call — that people complain about constantly and never fix.
 
-{{< product-grid ids="small-good-things-mug, not-today-anxiety-mug, be-still-sweatshirt" >}}
+{{< product-grid ids="folk-garden-coloring-book, gratitude-journal-365-prompts" >}}
 
-A mug and a warmer together make a complete gift for under fifty dollars, and the wording on the mug is what makes it personal rather than generic.
+For the evening itself, give them something slow to do with their hands: bold, easy coloring pages or a short daily journaling prompt pair perfectly with a candle and a warm drink.
 
 ## Quiet mornings
 

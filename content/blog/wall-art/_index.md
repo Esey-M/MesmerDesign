@@ -1,16 +1,25 @@
 ---
 title: "Wall Art & Posters"
 linkTitle: "Wall Art"
-description: "Bold, maximalist wall art and posters — animal oil-painting prints on rich crimson, made to order on museum-grade matte paper. Statement art for living rooms, offices, and moody interiors."
-keywords: ["wall art", "maximalist wall art", "animal wall art", "oil painting poster", "lion poster", "leopard poster", "crimson red wall art", "living room art print", "office wall art"]
+description: "Printable wall art and motivational posters — instant digital downloads you print at home at any size. Bright, optimistic typography for offices, desks and living rooms."
+keywords: ["printable wall art", "motivational poster printable", "digital download wall art", "office wall art", "typography print"]
+aliases:
+  - "/blog/wall-art/black-cat-king-poster/"
+  - "/blog/wall-art/black-cat-on-throne-poster/"
+  - "/blog/wall-art/black-cat-portrait-poster/"
+  - "/blog/wall-art/cat-king-poster/"
+  - "/blog/wall-art/leaping-leopard-poster/"
+  - "/blog/wall-art/leopard-hidden-leopards-poster/"
+  - "/blog/wall-art/leopard-king-poster/"
+  - "/blog/wall-art/leopard-oil-painting-poster/"
+  - "/blog/wall-art/lion-king-oil-painting-poster/"
+  - "/blog/wall-art/lion-portrait-oil-painting-poster/"
+  - "/blog/wall-art/lion-pride-oil-painting-poster/"
+  - "/blog/wall-art/roaring-lion-poster/"
 ---
 
-Some rooms need a quiet print. Others need a piece that stops people in the doorway. This is
-the second kind — bold, maximalist art prints where every design is a digital oil painting with
-visible palette-knife texture, printed to order on museum-grade matte paper that brings the
-brushwork to life.
+Printable wall art is the easiest way to change a room: download once, print at home or at a
+local print shop at exactly the size your frame needs, and swap it whenever you like.
 
-Our animal series leans into deep crimson backgrounds and gold-lit subjects — lions and their
-pride, leopards, a crowned cat king — the kind of statement art that anchors a living room,
-office, library, or moody bedroom. Browse the prints below; each comes in sizes from 8×10 up to
-a large-format 27×40 hero piece.
+Our prints lean bright and optimistic — bold typography that works above a desk, in a hallway,
+or anywhere you need a small daily nudge. Browse the prints below.

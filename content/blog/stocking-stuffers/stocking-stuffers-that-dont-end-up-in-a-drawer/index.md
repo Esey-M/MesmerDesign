@@ -9,7 +9,7 @@ author: "The MesmerDesign Team"
 themes: [cozy, funny]
 recipients: [her, him, friend, kids]
 occasions: [christmas]
-product_types: [mug, printable]
+product_types: [printable]
 keywords: ["stocking stuffers", "stocking stuffer ideas for adults", "stocking fillers", "small christmas gifts under 25", "stocking ideas for him", "stocking ideas for her"]
 faq:
   - q: "What makes a good stocking stuffer?"
@@ -18,6 +18,10 @@ faq:
     a: "Most people land between $30 and $60 across four or five small items. Spending more rarely improves it — stockings work through variety and surprise, not value."
   - q: "What are good stocking stuffers for adults?"
     a: "Consumables they'd never splurge on (good chocolate, nice lip balm), small solvers (a rechargeable hand warmer, a phone grip), and anything pocket-sized they'd use weekly. Avoid anything that needs a drawer."
+aliases:
+  - "/blog/christmas-gifts/"
+  - "/blog/christmas-gifts/christmas-calories-dont-count-mug/"
+  - "/blog/christmas-gifts/personalized-merry-christmas-mug/"
 ---
 
 {{< answer >}}
@@ -44,14 +48,14 @@ The **rechargeable hand warmer** is the standout. It doubles as a power bank, co
 
 Mini travel games earn their place differently — they're for the flat hours between Christmas dinner and bed, when everyone is too full to move and bored of the television.
 
-## For the person who gets one big thing too
+## A slip of paper that lasts all year
 
-{{< product-grid ids="christmas-calories-dont-count-mug, personalized-merry-christmas-mug" >}}
+{{< product-grid ids="gratitude-journal-365-prompts, folk-garden-coloring-book" >}}
 
-A mug is the right size to anchor a stocking rather than fill it — it takes up the volume so four small things feel like a full stocking rather than a handful.
+Printables pass the March test better than most stocking fillers: print the first pages, roll them with a ribbon, and the rest is waiting whenever they want it.
 
 Need to wrap the rest? Our [gift wrapping guide](/blog/gift-wrapping/how-to-wrap-a-gift-that-looks-considered/) covers the drawer kit that handles the whole season.
 
 {{< faq >}}
 
-{{< cta text="Browse Christmas gifts" >}}
+{{< cta text="Browse the shop" >}}

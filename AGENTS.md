@@ -15,6 +15,11 @@ building the site.
 - Purpose: drive organic + AI-search traffic to the owner's **print-on-demand Etsy shop
   "MesmerDesing"** (the misspelling is the real shop slug). The shop launched June 2026 with
   no sales/reviews, so the blog is the main acquisition channel.
+- **Catalog is digital-only since 2026-12-18.** The owner unlisted every physical POD product
+  (mugs, apparel, posters, puzzles, pet portraits). Only printable downloads remain: handwriting
+  workbooks, journals, coloring books, kids' learning packs, baby shower printables, one wall-art
+  printable and a side-hustle ebook. Don't recreate the deleted categories (christian, christmas,
+  graduation, new-job, teacher, business, funny, personalized, jigsaw, custom-pet-portraits).
 - Strategy: human-style, buyer-intent gift guides optimized for **SEO and GEO** (AI answer
   engines), built to scale to thousands of posts. Traffic path: **Pinterest → blog → Etsy**.
 - Secondary revenue: **Amazon Associates** links for complementary items the shop doesn't make.
@@ -214,23 +219,15 @@ pick a board name and tell the owner to create it once.
 
 | Category | Board |
 |---|---|
-| christmas-gifts, stocking-stuffers | Christmas Gift Ideas |
-| jigsaw-puzzle-gifts | Jigsaw Puzzles for Adults |
-| graduation-gifts | Graduation Gifts |
+| stocking-stuffers | Christmas Gift Ideas |
 | birthday-occasion posts (any category) | Birthday Gift Ideas |
-| new-job-gifts | New Job Gift Ideas |
 | wall-art, framing-and-display | Maximalist Wall Art |
-| custom-pet-portraits, pet-parent-gifts | Custom Pet Portraits |
-| christian-gifts | Christian Gift Ideas |
-| business-gifts | Business & Client Gifts |
+| pet-parent-gifts | Custom Pet Portraits |
 | handwriting-practice | Handwriting Practice |
 | kids-printables, craft-and-print-supplies | Kids Learning Printables |
 | party-printables | Baby Shower Games |
-| personalized-gifts | Personalized Gift Ideas |
-| funny-gifts | Funny Gift Ideas |
-| gifts-for-her (incl. mental-health/cottagecore mugs posted in funny-gifts) | Gifts for Her |
+| gifts-for-her | Gifts for Her |
 | gifts-for-him | Gifts for Him |
-| teacher-appreciation-gifts | Teacher Appreciation Gifts |
 | book-lover-gifts | Book Lover Gifts |
 | gift-wrapping | Gift Wrapping Ideas |
 | cozy-gifts | Cozy Gift Ideas |
@@ -238,22 +235,25 @@ pick a board name and tell the owner to create it once.
 | side-hustle-guides | Side Hustle Ideas |
 
 ### Products with no post yet (so no pin)
-walk-by-faith-sweatshirt, doing-better-than-you-think-mama-mug, teach-breathe-repeat-mug,
-i-can-do-hard-things-mug, cat-hair-is-my-glitter-shirt, my-dog-is-my-personality-shirt,
-savings-tracker-spreadsheet (as of 2026-07-15 — check before relying on this).
+None as of 2026-12-18 — every product in `data/products.yaml` has a post.
 
 (Not used: Pinterest's RSS auto-publish from `/index.xml` — it uses the cover image and a
 single board. The owner prefers the CSV for vertical images and board routing.)
 
 ---
 
-## 5. Product-line notes
+## 5. Playbook: remove unlisted products
 
-### Custom Pet Portraits (`content/blog/custom-pet-portraits/`)
-- Royal "king" cat/dog portraits in a crimson Renaissance style, made from the buyer's photo.
-- Each animal has two products/posts that cross-link: a **printed poster** (~under $30) and a
-  **digital download** (300 DPI, ~under $20). Ids: `custom-{cat,dog}-portrait-{poster,digital}`.
-- **Intentional quirk — don't "fix":** the cat digital listing reuses an old listing, so its URL
-  is `mesmerdesing.etsy.com/listing/4519687776/tigrinya-alphabet-poster-with-audio-qr`. Etsy keeps
-  the original slug after edits; it's correct. Other listing ids: cat poster 4527541580,
-  dog poster 4527549700, dog digital 4527562142.
+When the owner unlists products on Etsy:
+1. Remove their entries from `data/products.yaml` and delete `static/img/products/<id>.jpg`
+   and `static/img/pins/<id or post-slug>.jpg`.
+2. Delete posts built around them. Round-up guides with Amazon picks stay: strip the
+   `product-grid`/`product`/`cta id=` for the removed ids (swap in a still-listed product
+   where one fits) and fix copy that mentions them.
+3. **Redirect every deleted URL** with `aliases:` in the front matter of a surviving page
+   (category page if the category survives, a related guide, else `content/blog/_index.md`).
+   Deleted category URLs (`/blog/<cat>/`) get an alias too. Never leave a Pinterest-linked URL 404ing.
+4. Drop empty categories' `[[main]]` menu entries and any homepage gift-finder chip names in
+   `layouts/index.html`.
+5. Build, then check `grep -rhoE 'mesmerdesing\.etsy\.com/listing/[0-9]+' public | sort -u`
+   lists only live listings.

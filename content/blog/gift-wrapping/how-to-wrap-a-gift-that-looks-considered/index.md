@@ -42,10 +42,6 @@ Patterned paper does the opposite — you buy four kinds, half-use each one, and
 
 A rigid box with tissue paper takes fifteen seconds and requires no technique. It's the right call for mugs, anything round, and anything with corners that will tear paper.
 
-This matters more than it sounds for our own products — a mug wrapped in paper always ends up looking like a mug wrapped in paper.
-
-{{< product-grid ids="not-today-anxiety-mug, personalized-happy-birthday-mug" >}}
-
 ## The part that actually lands
 
 {{< amazon id="blank-cards" >}}

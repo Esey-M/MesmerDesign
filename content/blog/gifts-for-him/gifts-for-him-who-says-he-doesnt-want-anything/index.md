@@ -9,7 +9,7 @@ author: "The MesmerDesign Team"
 themes: [funny, home-decor]
 recipients: [him, dad, husband, coworker, friend]
 occasions: [christmas, birthday, new-job, fathers-day]
-product_types: [mug, poster, shirt]
+product_types: [digital]
 keywords: ["gifts for him", "gifts for men who want nothing", "gift ideas for husband", "new job gift for him", "practical gifts for men", "gifts for dad"]
 faq:
   - q: "What do you get a man who says he doesn't want anything?"
@@ -31,8 +31,6 @@ Take him at his word — then ignore the letter of it. Don't add an object. Impr
 
 ## Upgrade the coffee
 
-{{< product-grid ids="new-job-new-era-mug, be-badass-today-donkey-mug, new-job-built-to-lead-mug" >}}
-
 He already drinks coffee every morning. The mug is the cheap half of that ritual; the brewing is where a gift actually changes his day.
 
 {{< amazon id="pour-over-coffee-set" >}}
@@ -47,8 +45,6 @@ Starting a new job is the one window where a man will happily accept small pract
 
 The valet tray solves a problem he complains about without ever fixing: keys, wallet, watch and coins ending up in four different places every evening.
 
-{{< product-grid ids="think-outside-the-box-poster, custom-business-gift-mug" >}}
-
 ## Things he'll actually reach for
 
 {{< amazon-grid ids="multi-tool-pocket, whiskey-glass-set" >}}
@@ -57,11 +53,11 @@ The multi-tool is the classic answer to this whole question. He'll say it's unne
 
 Whiskey glasses work on a different logic: they get used the evening they're opened, which makes the gift feel immediately worth it rather than filed away for later.
 
-## If humour is the right register
+## If he's building something on the side
 
-{{< product-grid ids="my-dog-is-my-personality-shirt, doing-my-best-possum-shirt" >}}
+{{< product-grid ids="make-money-online-ebook" >}}
 
-One rule with funny gifts: the joke should be one **he** would make, not one about him. A shirt about how much he loves his dog lands. A shirt teasing him for something he's sensitive about does not, however funny it seemed in the shop.
+For the man who keeps mentioning a side project, a practical guide is a better nudge than another gadget. It's a digital download, so it works as a last-minute gift too.
 
 Giving him a print? [How to frame an art print](/blog/framing-and-display/how-to-frame-an-art-print/) saves him the guesswork on sizes.
 

@@ -9,7 +9,7 @@ author: "The MesmerDesign Team"
 themes: [home-decor, cozy]
 recipients: [her, him, friend, mom]
 occasions: [christmas, birthday]
-product_types: [poster, puzzle]
+product_types: [printable]
 keywords: ["gifts for book lovers", "gifts for readers", "bookish gifts", "reading accessories gift", "gift for someone who reads a lot", "book lover gift ideas not books"]
 faq:
   - q: "What do you buy a reader who owns everything?"
@@ -66,12 +66,6 @@ It's not a glamorous gift, but it gets daily use — which is the whole point.
 
 Heavy bookends are one of those things everyone needs and nobody buys. They pair naturally with
 art on the same shelf.
-
-{{< product-grid ids="christmas-bookshop-puzzle, black-cat-king-poster" >}}
-
-A bookshop jigsaw is an unusually good match for this person — cosy, slow, and shelf-adjacent.
-And if their reading corner leans dark academia, the crowned black cat oil painting sits right
-at home above a stack of books.
 
 {{< product-grid ids="gratitude-journal-365-prompts" >}}
 
