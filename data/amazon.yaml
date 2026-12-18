@@ -564,11 +564,11 @@ kdp-sharp-mind:
   asin: "B0HNPK88M3"
   image: "/img/books/sharp-mind-word-search.jpg"
   search: "Sharp Mind in 100 Days large print word search"
-kdp-tigrinya-word-search:
+kdp-gratitude-365:
   kdp: true
-  group: seniors
-  title: "Tigrinya Word Search Puzzle Book — 2000 Words"
-  note: "Can you find all 2,000 Tigrinya words? A word search book in Tigrinya."
-  asin: "B0H3Z58GSH"
-  image: "/img/books/tigrinya-word-search.jpg"
-  search: "Tigrinya word search puzzle book 2000 words"
+  group: coloring
+  title: "365 Days of Gratitude"
+  note: "A journal for a happier mind — one full year of daily prompts, one short page a day."
+  asin: "B0HM417X9Y"
+  image: "/img/books/gratitude-365-days.jpg"
+  search: "365 Days of Gratitude Journal Happier Mind Mesmer"

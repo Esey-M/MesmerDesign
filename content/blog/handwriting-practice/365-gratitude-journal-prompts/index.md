@@ -67,6 +67,12 @@ let the habit build.
 3. Write one small prompt a day — a sentence or a page, your call
 4. Tick the year tracker and watch the streak grow
 
+## Prefer a paperback?
+
+Rather write in a bound journal than on printed pages? The same year of daily prompts comes as a paperback.
+
+{{< amazon id="kdp-gratitude-365" >}}
+
 {{< cta text="Get the 365 gratitude journal" id="gratitude-journal-365-prompts" >}}
 
 Want your handwriting to look as good as the habit feels? This pairs naturally with our [guided handwriting journal](/blog/handwriting-practice/handwriting-practice-guided-journal/) and the wider [handwriting practice series](/blog/handwriting-practice/).

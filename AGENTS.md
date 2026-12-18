@@ -42,8 +42,8 @@ building the site.
   `image` = our own cover in `static/img/books/`) plus a few companion supplies used in articles.
   Never hard-code product links in posts. Link a KDP book in an article with
   `{{</* amazon-grid ids="kdp-…" */>}}` (e.g. a "Prefer a paperback?" section).
-- KDP covers in `static/img/books/` are currently ~100px crops from KDP-bookshelf screenshots;
-  replace with full-size cover JPGs when the owner sends them (same filenames).
+- KDP covers in `static/img/books/` are the owner's full cover files (`sips -Z 600`, JPG 85).
+  The Tigrinya/Amharic books are intentionally **not** on the site (owner's call, 2026-12-18).
 - Shortcodes in `layouts/shortcodes/`: `answer`, `product`, `product-grid`, `cta`, `faq`,
   `disclosure`, `amazon`, `amazon-grid`, `current-year`.
 - SEO/GEO is automatic per page: JSON-LD (BlogPosting, ItemList, FAQPage, BreadcrumbList,
