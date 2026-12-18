@@ -1,13 +1,13 @@
 ---
-title: "Cozy & Comfort Gifts"
-linkTitle: "Cozy Gifts"
-description: "Blankets, candles, warm socks and slow mornings — comfort gifts for people who are hard to buy for because they already have everything except rest."
-keywords: ["cozy gifts", "comfort gifts", "hygge gift ideas", "gifts for someone who has everything", "self care gift ideas", "warm gifts for winter"]
+title: "Coloring Pages & Mindful Activities"
+linkTitle: "Coloring"
+description: "Printable coloring pages and calm, screen-free activities for adults — bold, easy designs to slow down with a pencil instead of a phone."
+keywords: ["coloring pages for adults", "printable coloring pages", "mindful activities", "screen-free activities for adults", "easy coloring pages"]
+aliases:
+  - "/blog/cozy-gifts/cozy-gifts-for-people-who-have-everything/"
 ---
 
-Comfort is the one category almost nobody buys enough of for themselves. People replace a phone
-without blinking and keep the same thin blanket for nine years.
+Coloring is one of the easiest ways to put the phone down for half an hour. No skill needed,
+no wrong answers — just a page, a few pencils and something quiet to focus on.
 
-That's what makes it such reliable gifting ground. These guides cover the warm, slow, tactile
-things — blankets, candles, thick socks, a mug that stays hot — for the person who insists they
-don't need anything.
+These guides cover our printable coloring pages and other calm, offline activities for adults.

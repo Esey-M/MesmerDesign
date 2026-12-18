@@ -1,15 +1,14 @@
 ---
 title: "Contact"
-description: "Get in touch with MesmerDesign — questions about a gift guide, a custom order, or a bulk business gift quote."
+description: "Get in touch with MesmerDesign — questions about a printable, a paperback, or a download that didn't arrive."
 ---
 
 ## Get in touch
 
-Have a question about a gift, a custom order, or a bulk business quote? We'd love to hear
-from you.
+Have a question about a printable, a paperback, or a download? We'd love to hear from you.
 
 - **Email:** [simonmhretab17@gmail.com](mailto:simonmhretab17@gmail.com)
-- **Etsy messages:** the fastest way to ask about an order — [message us on Etsy](https://mesmerdesing.etsy.com/)
+- **Etsy messages:** the fastest way to ask about a digital order — [message us on Etsy](https://masterhandwriting.etsy.com/)
 
-For custom and bulk business gifts, include the quantity and your deadline and we'll send
-a quote.
+For paperback orders (shipping, returns, damaged copies), Amazon's customer service handles
+those directly from your Amazon account.

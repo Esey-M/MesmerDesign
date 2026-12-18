@@ -67,6 +67,12 @@ same sentence again and compare. That comparison page is the best part of the wh
 3. Ten minutes a day: trace the gray letters, then continue on your own along the guides
 4. On day thirty, rewrite your day-one sentence and see the difference
 
+## Prefer a paperback?
+
+Ready for joined-up writing next, or rather practise in a bound book? Our cursive workbook for adults is available as a paperback.
+
+{{< amazon-grid ids="kdp-cursive-adults" >}}
+
 {{< cta text="Get the neat handwriting workbook" id="neat-handwriting-workbook" >}}
 
 Want cursive too? This is Volume 01 of our Handwriting Practice Series — the [cursive workbook](/blog/handwriting-practice/cursive-handwriting-practice-sheets-for-adults/) and [guided journal](/blog/handwriting-practice/handwriting-practice-guided-journal/) continue the path, or grab [all three in one bundle](/blog/handwriting-practice/handwriting-practice-workbook-bundle/) and save.

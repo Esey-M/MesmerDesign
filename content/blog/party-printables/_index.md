@@ -1,8 +1,10 @@
 ---
 title: "Party Games & Printables for Every Celebration"
 linkTitle: "Party Games"
-description: "Printable party games and celebration packs — baby shower games, keepsakes and more in elegant, modern designs. Instant PDF downloads in US Letter + A4, print one per guest."
+description: "Printable party games and celebration packs — baby shower coloring keepsakes and more in elegant, modern designs. Instant PDF downloads in US Letter + A4, print one per guest."
 keywords: ["printable party games", "baby shower games printable", "party game printables", "gender neutral baby shower games", "instant download party games", "party printables pdf"]
+aliases:
+  - "/blog/party-printables/baby-shower-games-bundle-printable/"
 ---
 
 The best parties feel effortless — and the secret is usually a stack of printed games waiting on

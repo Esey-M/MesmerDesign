@@ -2,53 +2,53 @@
 <section class="hero{{ with site.Params.heroImage }} hero--split{{ end }}">
   <div class="container">
     <div class="hero-copy">
-      <span class="eyebrow">Instant download · Print at home</span>
-      <h1>{{ .Title | default "Gift ideas worth giving" }}</h1>
+      <span class="eyebrow">Handwriting · Coloring · Screen-free time</span>
+      <h1>{{ .Title }}</h1>
       <p>{{ .Params.intro | default site.Params.description }}</p>
       <div class="hero-cta">
-        <a class="btn btn-light" href="{{ "/blog/" | relURL }}">Browse gift guides</a>
-        {{ with site.Params.etsyShopURL }}<a class="btn btn-ghost-light" href="{{ . }}" rel="noopener" target="_blank">Shop on Etsy</a>{{ end }}
-      </div>
-      <div class="gift-finder">
-        <span class="gift-finder-label">Find a gift for…</span>
-        <div class="gift-finder-chips">
-          {{ $picks := slice "For Him" "For Her" "For Kids" "Baby Shower" "Stocking Stuffers" "Cozy Gifts" "Print Supplies" }}
-          {{ range site.Menus.main }}
-            {{ if in $picks .Name }}<a class="chip" href="{{ .PageRef | default .URL | relURL }}">{{ .Name }}</a>{{ end }}
-          {{ end }}
-        </div>
+        <a class="btn btn-light" href="{{ "/digital/" | relURL }}">Printable downloads</a>
+        <a class="btn btn-ghost-light" href="{{ "/physical/" | relURL }}">Paperback books</a>
       </div>
     </div>
     {{ with site.Params.heroImage }}
     <div class="hero-media">
-      <img src="{{ . | relURL }}" alt="A deep red gift box with a satin ribbon and gold accent" loading="eager" width="1200" height="800">
+      <img src="{{ . | relURL }}" alt="Printable handwriting practice workbook pages" loading="eager">
     </div>
     {{ end }}
   </div>
 </section>
 
-{{/* Category hubs — bold dark cards */}}
+{{/* The two ways to buy */}}
 <section class="section">
   <div class="container">
-    <div class="section-title"><div><span class="eyebrow">Find the one</span><h2>Shop by category</h2></div></div>
-    <div class="grid">
-      {{ range where site.Sections "Type" "blog" }}
-        {{ range .Sections }}
-        <a class="cat-card" href="{{ .Permalink }}">
-          <h3>{{ .LinkTitle }}</h3>
-          <span class="meta">{{ len .RegularPagesRecursive }} guide{{ if ne (len .RegularPagesRecursive) 1 }}s{{ end }} →</span>
-        </a>
-        {{ end }}
-      {{ end }}
+    <div class="section-title"><div><span class="eyebrow">Pick your format</span><h2>Print it, or hold it</h2></div></div>
+    <div class="format-grid">
+      <a class="format-card" href="{{ "/digital/" | relURL }}">
+        <img src="{{ "/img/products/handwriting-workbook-bundle.jpg" | relURL }}" alt="Printable handwriting workbook bundle" loading="lazy">
+        <div>
+          <h3>Digital Products</h3>
+          <p>Instant PDF downloads — handwriting, cursive and calligraphy sheets, journals, kids' learning packs and coloring pages. Print at home as often as you like.</p>
+          <span class="format-link">{{ len site.Data.products }} downloads on Etsy →</span>
+        </div>
+      </a>
+      <a class="format-card" href="{{ "/physical/" | relURL }}">
+        <img src="{{ "/img/books/cursive-workbook-adults.jpg" | relURL }}" alt="The Cursive Handwriting Workbook for Adults paperback" loading="lazy" class="format-book">
+        <div>
+          <h3>Physical Products</h3>
+          <p>Paperback workbooks, coloring books and large-print puzzle books for kids, adults and seniors — printed and shipped by Amazon.</p>
+          {{ $n := 0 }}{{ range site.Data.amazon }}{{ if .kdp }}{{ $n = add $n 1 }}{{ end }}{{ end }}
+          <span class="format-link">{{ $n }} paperbacks on Amazon →</span>
+        </div>
+      </a>
     </div>
   </div>
 </section>
 
-{{/* Latest posts */}}
+{{/* Latest articles */}}
 <section class="section alt">
   <div class="container">
     <div class="section-title">
-      <div><span class="eyebrow">Fresh ideas</span><h2>Latest guides</h2></div>
+      <div><span class="eyebrow">Learn &amp; practise</span><h2>Latest articles</h2></div>
       <a href="{{ "/blog/" | relURL }}">See all →</a>
     </div>
     <div class="grid">

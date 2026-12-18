@@ -12,17 +12,20 @@ building the site.
 - A **Hugo static-site blog** (Hugo v0.163 **extended**) live at **https://mesmerdesignshop.com**.
   Repo: `github.com/Esey-M/MesmerDesign` (public). Deploys via GitHub Actions
   (`.github/workflows/deploy.yml`) on every push to `main`.
-- Purpose: drive organic + AI-search traffic to the owner's **print-on-demand Etsy shop
-  "MesmerDesing"** (the misspelling is the real shop slug). The shop launched June 2026 with
-  no sales/reviews, so the blog is the main acquisition channel.
-- **Catalog is digital-only since 2026-12-18.** The owner unlisted every physical POD product
-  (mugs, apparel, posters, puzzles, pet portraits). Only printable downloads remain: handwriting
-  workbooks, journals, coloring books, kids' learning packs, baby shower printables, one wall-art
-  printable and a side-hustle ebook. Don't recreate the deleted categories (christian, christmas,
-  graduation, new-job, teacher, business, funny, personalized, jigsaw, custom-pet-portraits).
-- Strategy: human-style, buyer-intent gift guides optimized for **SEO and GEO** (AI answer
-  engines), built to scale to thousands of posts. Traffic path: **Pinterest → blog → Etsy**.
-- Secondary revenue: **Amazon Associates** links for complementary items the shop doesn't make.
+- **Core goal (since 2026-12-18): supporting handwriting and offline / screen-free activities**
+  — handwriting, cursive and calligraphy practice, kids' learning, coloring, puzzles. It is
+  **no longer a gift-ideas site**: all gift guides and gift categories were deleted (old URLs
+  redirect via `aliases`). Don't write gift guides.
+- **The site is deliberately simple. The header has exactly two links:**
+  - **Digital Products** (`/digital/`) — printable PDFs sold in the owner's Etsy shop
+    **"MasterHandwriting"** (renamed from "MesmerDesing" on 2026-12-18). Data: `data/products.yaml`.
+  - **Physical Products** (`/physical/`) — the owner's own **Amazon KDP paperbacks** (author
+    "Mesmer"), linked with the Associates tag. Data: `data/amazon.yaml` entries with `kdp: true`.
+  Both pages are rendered by `layouts/_default/shop.html` straight from the data files, grouped by
+  each entry's `group` field — adding a product = adding a YAML entry with a `group`
+  (digital: handwriting|kids|coloring|other; physical: handwriting|kids|coloring|seniors).
+  Articles (`/blog/`) are reached from the homepage and the footer only.
+- Traffic path: **Pinterest/search → article or product page → Etsy / Amazon**.
 - **Workflow with the owner:** they send a product (Etsy listing URL + image) and the assistant
   writes and publishes the post end to end. Keep it that simple — don't ask them to learn Hugo.
 
@@ -34,8 +37,13 @@ building the site.
 - Posts are page bundles: `content/blog/<category>/<slug>/index.md` (+ `cover.jpg`).
   Category `_index.md` = pillar page. Taxonomies `recipients`, `occasions`, `themes`,
   `product_types` auto-generate landing pages.
-- **All Etsy products live in `data/products.yaml`** (keyed by id). **All Amazon companion
-  products live in `data/amazon.yaml`.** Never hard-code product links in posts.
+- **All Etsy products live in `data/products.yaml`** (keyed by id, with `group`). **All Amazon
+  products live in `data/amazon.yaml`** — the owner's KDP books (`kdp: true`, `asin`, `group`,
+  `image` = our own cover in `static/img/books/`) plus a few companion supplies used in articles.
+  Never hard-code product links in posts. Link a KDP book in an article with
+  `{{</* amazon-grid ids="kdp-…" */>}}` (e.g. a "Prefer a paperback?" section).
+- KDP covers in `static/img/books/` are currently ~100px crops from KDP-bookshelf screenshots;
+  replace with full-size cover JPGs when the owner sends them (same filenames).
 - Shortcodes in `layouts/shortcodes/`: `answer`, `product`, `product-grid`, `cta`, `faq`,
   `disclosure`, `amazon`, `amazon-grid`, `current-year`.
 - SEO/GEO is automatic per page: JSON-LD (BlogPosting, ItemList, FAQPage, BreadcrumbList,
@@ -78,11 +86,11 @@ order", or "print-on-demand". "We design" is fine.
   has rejected cropped mug designs more than once.
 
 ### Etsy links: use the shop subdomain (Share & Save)
-- Every shop/listing link uses **`https://mesmerdesing.etsy.com/...`**, never `www.etsy.com`
+- Every shop/listing link uses **`https://masterhandwriting.etsy.com/...`**, never `www.etsy.com`
   — Etsy charges a lower fee on off-site sales through the seller's own subdomain link.
-- Listing: `https://mesmerdesing.etsy.com/listing/<id>/<slug>` (same path, host swapped).
+- Listing: `https://masterhandwriting.etsy.com/listing/<id>/<slug>` (same path, host swapped).
   If given a `www.etsy.com/listing/...` URL, swap the host before saving.
-- Shop home: `https://mesmerdesing.etsy.com/` — **do not append `/shop/MesmerDesing`**
+- Shop home: `https://masterhandwriting.etsy.com/` — **do not append `/shop/MasterHandwriting`**
   (produces a doubled path that 404s).
 - Exception: Etsy's own corporate pages (e.g. `https://www.etsy.com/legal/privacy/`) stay on `www`.
 - UTM tags are appended automatically by `layouts/partials/func/etsy-url.html`.
@@ -106,6 +114,9 @@ order", or "print-on-demand". "We design" is fine.
   `indexnow_full_resubmit: true` is only for a domain move or sitewide URL change.
 
 ### Amazon Associates
+- The owner's own KDP paperbacks are Amazon products too: link them only via `data/amazon.yaml`
+  (`asin`), so the tag is added automatically. Never show their Amazon price. Our self-hosted
+  cover images are fine (it's our artwork); never use Amazon-hosted images.
 - Tag **`mesmerdesign-20`**. Approved 2026-09-05; needs **3 qualifying sales by 2027-03-04**
   or access is withdrawn.
 - Amazon links are **additive** — for complementary items (frames/hanging hardware for wall
@@ -255,5 +266,5 @@ When the owner unlists products on Etsy:
    Deleted category URLs (`/blog/<cat>/`) get an alias too. Never leave a Pinterest-linked URL 404ing.
 4. Drop empty categories' `[[main]]` menu entries and any homepage gift-finder chip names in
    `layouts/index.html`.
-5. Build, then check `grep -rhoE 'mesmerdesing\.etsy\.com/listing/[0-9]+' public | sort -u`
+5. Build, then check `grep -rhoE 'masterhandwriting\.etsy\.com/listing/[0-9]+' public | sort -u`
    lists only live listings.

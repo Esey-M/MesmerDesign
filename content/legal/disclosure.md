@@ -1,19 +1,23 @@
 ---
 title: "Disclosure"
-description: "How MesmerDesign features products in its gift guides, and how we earn."
+description: "How MesmerDesign features its own printables and paperbacks, and how we earn."
 private: true
 ---
 
 ## Our promise on recommendations
 
-MesmerDesign is the maker of many of the products featured in these guides. When we
-recommend one of our own items, it's a product we design and make to order in our own
-[Etsy shop](https://mesmerdesing.etsy.com/) — we earn no third-party commission on those
-links, because you're buying directly from us.
+Almost everything on this site is our own work:
 
-Some guides also point to products we **don't** make — the frame for a print, the craft
-supplies that go with a printable, the book that pairs with a gift. Those are usually
-Amazon links, and they work differently.
+- **Digital products** are printable PDFs we design and sell in our own
+  [Etsy shop](https://masterhandwriting.etsy.com/). You buy directly from us; there's no
+  third-party commission.
+- **Physical products** are paperback books we write and design, printed and sold by Amazon.
+  When you buy one, we earn the author royalty — and because those links are Amazon affiliate
+  links, we may also earn an affiliate commission. Both come out of Amazon's side, **at no
+  extra cost to you**.
+
+A few articles also point to products we **don't** make — paper to print on, a laminator,
+coloring pencils. Those are Amazon affiliate links too.
 
 ## Affiliate links
 

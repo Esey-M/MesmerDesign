@@ -1,0 +1,81 @@
+{{ define "main" }}
+{{- /* Product hub pages (/digital/, /physical/). Driven entirely by data:
+       digital  = data/products.yaml (Etsy downloads), grouped by `group`
+       physical = data/amazon.yaml entries with `kdp: true`, grouped by `group`
+       Add a product to the YAML with a `group` and it appears here. */ -}}
+{{ $page := . }}
+{{ partial "breadcrumbs.html" . }}
+<article class="container">
+  <header class="article-header narrow">
+    <h1>{{ .Title }}</h1>
+    {{ with .Params.description }}<p class="lead">{{ . }}</p>{{ end }}
+  </header>
+  {{ with .Content }}<div class="prose narrow">{{ . }}</div>{{ end }}
+
+  {{ if eq .Params.shop "digital" }}
+    {{ $groups := slice
+      (dict "key" "handwriting" "title" "Handwriting practice")
+      (dict "key" "kids" "title" "Kids' learning & coloring")
+      (dict "key" "coloring" "title" "Coloring & journaling")
+      (dict "key" "other" "title" "Custom portraits") }}
+    {{ range $groups }}
+      {{ $g := .key }}{{ $gtitle := .title }}
+      {{ $items := slice }}
+      {{ range $id, $p := site.Data.products }}{{ if eq $p.group $g }}{{ $items = $items | append (dict "id" $id "p" $p) }}{{ end }}{{ end }}
+      {{ with $items }}
+      <section class="shop-group">
+        <h2>{{ $gtitle }}</h2>
+        <div class="product-grid">
+          {{ range . }}
+          {{ $href := partial "func/etsy-url.html" (dict "url" .p.url "campaign" .id "page" $page) }}
+          <div class="product">
+            <img src="{{ .p.image | relURL }}" alt="{{ .p.title }}" width="320" height="320" loading="lazy">
+            <div class="pbody">
+              <div class="ptitle">{{ .p.title }}</div>
+              {{ with .p.price }}<div class="pprice">Under {{ site.Params.pricing.symbol }}{{ partial "func/us-price.html" . }}</div>{{ end }}
+              <a class="btn" href="{{ $href }}" rel="sponsored noopener" target="_blank">Buy on Etsy →</a>
+            </div>
+          </div>
+          {{ end }}
+        </div>
+      </section>
+      {{ end }}
+    {{ end }}
+    <p class="disclosure">Instant PDF downloads sold through our Etsy shop. Prices shown are approximate US prices (VAT excluded) — Etsy shows your exact total at checkout. <a href="{{ "/legal/disclosure/" | relURL }}">Learn more</a>.</p>
+  {{ end }}
+
+  {{ if eq .Params.shop "physical" }}
+    {{ $groups := slice
+      (dict "key" "handwriting" "title" "Handwriting workbooks")
+      (dict "key" "kids" "title" "Kids' activity books")
+      (dict "key" "coloring" "title" "Coloring books for adults")
+      (dict "key" "seniors" "title" "Large print & puzzle books") }}
+    {{ range $groups }}
+      {{ $g := .key }}{{ $gtitle := .title }}
+      {{ $items := slice }}
+      {{ range $id, $a := site.Data.amazon }}{{ if and $a.kdp (eq $a.group $g) }}{{ $items = $items | append $a }}{{ end }}{{ end }}
+      {{ with $items }}
+      <section class="shop-group">
+        <h2>{{ $gtitle }}</h2>
+        <div class="book-grid">
+          {{ range . }}
+          {{ $href := partial "func/amazon-url.html" (dict "url" (printf "https://www.amazon.com/dp/%s" .asin) "search" .search) }}
+          <div class="book">
+            <a href="{{ $href }}" rel="sponsored nofollow noopener" target="_blank" class="book-cover">
+              <img src="{{ .image | relURL }}" alt="{{ .title }} — paperback cover" loading="lazy">
+            </a>
+            <div class="pbody">
+              <div class="ptitle">{{ .title }}</div>
+              <p>{{ .note }}</p>
+              <a class="btn btn-amazon" href="{{ $href }}" rel="sponsored nofollow noopener" target="_blank">See it on Amazon →</a>
+            </div>
+          </div>
+          {{ end }}
+        </div>
+      </section>
+      {{ end }}
+    {{ end }}
+    <p class="disclosure">Paperbacks written and designed by us, printed and shipped by Amazon. As an Amazon Associate we earn from qualifying purchases, at no extra cost to you. <a href="{{ "/legal/disclosure/" | relURL }}">Learn more</a>.</p>
+  {{ end }}
+</article>
+{{ end }}

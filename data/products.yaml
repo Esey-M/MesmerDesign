@@ -12,7 +12,8 @@
 
 neat-handwriting-workbook:
   title: "Neat Handwriting Practice Sheets for Adults, 36-Page Printable Penmanship Workbook PDF"
-  url: "https://mesmerdesing.etsy.com/listing/4542735231/neat-handwriting-practice-sheets-for"
+  group: handwriting
+  url: "https://masterhandwriting.etsy.com/listing/4542735231/neat-handwriting-practice-sheets-for"
   price: "5,00"
   image: "/img/products/neat-handwriting-workbook.jpg"
   themes: [handwriting, self-improvement, stationery]
@@ -22,7 +23,8 @@ neat-handwriting-workbook:
 
 cursive-handwriting-workbook:
   title: "Cursive Handwriting Practice Sheets for Adults, 32-Page Printable Cursive Workbook PDF"
-  url: "https://mesmerdesing.etsy.com/listing/4542751022/cursive-handwriting-practice-sheets-for"
+  group: handwriting
+  url: "https://masterhandwriting.etsy.com/listing/4542751022/cursive-handwriting-practice-sheets-for"
   price: "5,00"
   image: "/img/products/cursive-handwriting-workbook.jpg"
   themes: [handwriting, self-improvement, stationery]
@@ -32,7 +34,8 @@ cursive-handwriting-workbook:
 
 everyday-handwriting-journal:
   title: "Handwriting Practice & Guided Journal, 30 Days of Journaling Prompts, Printable PDF Workbook"
-  url: "https://mesmerdesing.etsy.com/listing/4542740345/handwriting-practice-guided-journal-30"
+  group: handwriting
+  url: "https://masterhandwriting.etsy.com/listing/4542740345/handwriting-practice-guided-journal-30"
   price: "5,00"
   image: "/img/products/everyday-handwriting-journal.jpg"
   themes: [handwriting, self-improvement, journaling, self-care]
@@ -42,7 +45,8 @@ everyday-handwriting-journal:
 
 handwriting-workbook-bundle:
   title: "Handwriting Practice Workbook Bundle, 98 Pages of Print, Cursive & Journaling Sheets for Adults"
-  url: "https://mesmerdesing.etsy.com/listing/4542750801/handwriting-practice-workbook-bundle-98"
+  group: handwriting
+  url: "https://masterhandwriting.etsy.com/listing/4542750801/handwriting-practice-workbook-bundle-98"
   price: "10,00"
   image: "/img/products/handwriting-workbook-bundle.jpg"
   themes: [handwriting, self-improvement, stationery, journaling]
@@ -52,7 +56,8 @@ handwriting-workbook-bundle:
 
 kids-handwriting-workbook:
   title: "Kids Handwriting Practice Workbook Ages 5-8, Printable Alphabet Tracing & Letter Practice Sheets PDF"
-  url: "https://mesmerdesing.etsy.com/listing/4544311423/kids-handwriting-practice-workbook-ages"
+  group: kids
+  url: "https://masterhandwriting.etsy.com/listing/4544311423/kids-handwriting-practice-workbook-ages"
   price: "3,99"
   image: "/img/products/kids-handwriting-workbook.jpg"
   themes: [handwriting, kids, education, homeschool]
@@ -62,7 +67,8 @@ kids-handwriting-workbook:
 
 kindergarten-readiness-curriculum:
   title: "Kindergarten Curriculum Printable, 101-Page Homeschool Readiness Pack, Letters Numbers & Math, Ages 4-6"
-  url: "https://mesmerdesing.etsy.com/listing/4544930758/kindergarten-curriculum-printable-101"
+  group: kids
+  url: "https://masterhandwriting.etsy.com/listing/4544930758/kindergarten-curriculum-printable-101"
   price: "3,99"
   image: "/img/products/kindergarten-readiness-curriculum.jpg"
   themes: [kids, education, homeschool, handwriting]
@@ -70,19 +76,10 @@ kindergarten-readiness-curriculum:
   occasions: [back-to-school, birthday, last-minute]
   product_types: [digital-download, printable, workbook]
 
-baby-shower-games-bundle:
-  title: "Baby Shower Games Bundle Printable, 11 Fun Games, Sage Greenery, Gender Neutral"
-  url: "https://mesmerdesing.etsy.com/listing/4544331360/baby-shower-games-bundle-printable-11"
-  price: "3,99"
-  image: "/img/products/baby-shower-games-bundle.jpg"
-  themes: [party, baby-shower, games]
-  recipients: [her, mom, friend, host]
-  occasions: [baby-shower, gender-reveal, last-minute]
-  product_types: [digital-download, printable]
-
 gratitude-journal-365-prompts:
   title: "365 Gratitude Journal Prompts Printable, A Full Year of Daily Journaling Prompts PDF"
-  url: "https://mesmerdesing.etsy.com/listing/4544329636/365-gratitude-journal-prompts-printable"
+  group: coloring
+  url: "https://masterhandwriting.etsy.com/listing/4544329636/365-gratitude-journal-prompts-printable"
   price: "3,99"
   image: "/img/products/gratitude-journal-365-prompts.jpg"
   themes: [journaling, self-care, self-improvement, handwriting]
@@ -92,7 +89,8 @@ gratitude-journal-365-prompts:
 
 abc-animal-coloring-book:
   title: "ABC Animal Coloring Book Printable, 26 Alphabet Coloring Pages for Kids with Colour Guide, Toddler Activity PDF"
-  url: "https://mesmerdesing.etsy.com/listing/4557346161/abc-animal-coloring-book-printable-26"
+  group: kids
+  url: "https://masterhandwriting.etsy.com/listing/4557346161/abc-animal-coloring-book-printable-26"
   price: "3,99"
   image: "/img/products/abc-animal-coloring-book.jpg"
   themes: [kids, education, alphabet, animals, coloring]
@@ -102,7 +100,8 @@ abc-animal-coloring-book:
 
 baby-shower-abc-coloring-book:
   title: "Baby Shower ABC Coloring Book Printable, Alphabet Activity for Guests, Baby's First Book Keepsake, 26 Pages PDF"
-  url: "https://mesmerdesing.etsy.com/listing/4557348903/baby-shower-abc-coloring-book-printable"
+  group: kids
+  url: "https://masterhandwriting.etsy.com/listing/4557348903/baby-shower-abc-coloring-book-printable"
   price: "3,99"
   image: "/img/products/baby-shower-abc-coloring-book.jpg"
   themes: [party, baby-shower, alphabet, animals, coloring, keepsake]
@@ -112,7 +111,8 @@ baby-shower-abc-coloring-book:
 
 folk-garden-coloring-book:
   title: "Folk Floral Coloring Pages for Adults, 30 Bold and Easy Boho Designs, Printable PDF"
-  url: "https://mesmerdesing.etsy.com/listing/4573175673/folk-floral-coloring-pages-for-adults-30"
+  group: coloring
+  url: "https://masterhandwriting.etsy.com/listing/4573175673/folk-floral-coloring-pages-for-adults-30"
   price: "3,99"
   image: "/img/products/folk-garden-coloring-book.jpg"
   themes: [coloring, self-care, cozy, boho, folk-art, floral]
@@ -120,22 +120,47 @@ folk-garden-coloring-book:
   occasions: [birthday, christmas, new-year, mothers-day, last-minute]
   product_types: [digital-download, printable, coloring-book]
 
-whats-the-best-that-could-happen-print:
-  title: "What's The Best That Could Happen Print, Dopamine Decor Motivational Poster, Printable Wall Art"
-  url: "https://mesmerdesing.etsy.com/listing/4575127961/whats-the-best-that-could-happen-print"
-  price: "3,99"
-  image: "/img/products/whats-the-best-that-could-happen-print.jpg"
-  themes: [motivational, typography, dopamine-decor, office, maximalist]
-  recipients: [her, him, friend, coworker, teen, graduate]
-  occasions: [new-job, graduation, new-year, housewarming, birthday, last-minute]
-  product_types: [digital-download, printable, wall-art, poster]
+calligraphy-workbook:
+  title: "Calligraphy Practice Sheets for Beginners, 100-Page Brush Pen & Faux Lettering Workbook PDF"
+  url: "https://masterhandwriting.etsy.com/listing/4602996261/calligraphy-practice-sheets-for"
+  price: "7,25"
+  image: "/img/products/calligraphy-workbook.jpg"
+  group: handwriting
+  themes: [handwriting, calligraphy, self-improvement]
+  recipients: [her, him, teen, friend]
+  occasions: [birthday, christmas, last-minute]
+  product_types: [digital-download, printable, workbook]
 
-make-money-online-ebook:
-  title: "Make Money Online, 16 Ways to Make 5k a Month, Side Hustle Guide PDF, 48-Page Digital Download"
-  url: "https://mesmerdesing.etsy.com/listing/4569527777/make-money-online-ebook-16-ways-to-make"
-  price: "3,99"
-  image: "/img/products/make-money-online-ebook.jpg"
-  themes: [side-hustle, online-income, business, self-improvement, planning]
-  recipients: [her, him, friend, teen, graduate, coworker]
-  occasions: [new-year, graduation, new-job, birthday, last-minute]
-  product_types: [digital-download, ebook, guide]
+cursive-practice-sheets-100:
+  title: "Cursive Handwriting Practice Sheets, 100-Page Connected Script Workbook for Adults & Teens PDF"
+  url: "https://masterhandwriting.etsy.com/listing/4602998643/cursive-handwriting-practice-sheets-100"
+  price: "6,04"
+  image: "/img/products/cursive-practice-sheets-100.jpg"
+  group: handwriting
+  themes: [handwriting, cursive, self-improvement]
+  recipients: [her, him, teen]
+  occasions: [back-to-school, last-minute]
+  product_types: [digital-download, printable, workbook]
+
+handwriting-for-adults-100:
+  title: "Handwriting Practice Sheets for Adults, 100-Page Neat Print Handwriting Workbook PDF"
+  url: "https://masterhandwriting.etsy.com/listing/4602999843/handwriting-practice-sheets-for-adults"
+  price: "4,83"
+  image: "/img/products/handwriting-for-adults-100.jpg"
+  group: handwriting
+  themes: [handwriting, self-improvement]
+  recipients: [her, him, teen]
+  occasions: [new-year, last-minute]
+  product_types: [digital-download, printable, workbook]
+
+custom-dog-portrait-digital:
+  title: "Custom Dog Portrait Digital Download, Royal Dog King Printable Pet Portrait from Photo"
+  url: "https://masterhandwriting.etsy.com/listing/4527562142/custom-dog-portrait-digital-download"
+  price: "20,00"
+  image: "/img/products/custom-dog-portrait-digital.jpg"
+  group: other
+  themes: [personalized, pet, animal]
+  recipients: [dog-lover, her, him]
+  occasions: [birthday, christmas, last-minute]
+  product_types: [digital-download, printable]
+

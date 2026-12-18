@@ -91,7 +91,7 @@ shop and ask for cardstock. It's usually cheaper than the ink.
 Every pack is an instant-download PDF, so you print exactly what you need and reprint whenever a
 page gets ruined — which is the quiet advantage of printables over a physical workbook.
 
-Printing wall art rather than worksheets? Then read [how to frame an art print](/blog/framing-and-display/how-to-frame-an-art-print/) before you buy a frame.
+Looking for something to print? Browse all our [printable workbooks and activity packs](/digital/).
 
 {{< faq >}}
 

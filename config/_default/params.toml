@@ -1,8 +1,8 @@
 # ── Brand / SEO defaults ────────────────────────────────────────────────────
-description = "Printable handwriting workbooks, journals, coloring pages and learning packs — instant downloads on Etsy — plus practical gift guides."
-tagline = "Gift ideas worth giving."
+description = "Handwriting practice workbooks, coloring books and screen-free activities for kids and adults — printable downloads on Etsy and paperbacks on Amazon."
+tagline = "Better handwriting, one page at a time."
 author = "MesmerDesign"
-keywords = ["handwriting practice sheets", "printable workbooks", "printable journals", "coloring pages", "gift guides"]
+keywords = ["handwriting practice sheets", "printable workbooks", "printable journals", "coloring books", "cursive workbook", "offline activities"]
 
 # Brand colors (deep maroon primary). Used by assets/css/main.css via :root vars.
 brandColor = "#750303"
@@ -10,10 +10,10 @@ brandColor = "#750303"
 # Optional home-page hero image (shows on the right of a split hero).
 # Leave empty to keep the centered text-only hero. To turn it on, drop a
 # roughly square image in static/img/ and set its path, e.g. "/img/hero-gifts.png".
-heroImage = "/img/hero-gifts.jpg"
+heroImage = "/img/products/handwriting-workbook-bundle.jpg"
 
 # Where shoppers go to buy. Used by CTAs and the Organization schema.
-etsyShopURL = "https://mesmerdesing.etsy.com/"
+etsyShopURL = "https://masterhandwriting.etsy.com/"
 
 # ── Amazon Associates ───────────────────────────────────────────────────────
 # Our Associates tracking tag, appended to every Amazon link by the
@@ -50,7 +50,7 @@ amazonTag = "mesmerdesign-20"
 
 # Social profiles (sameAs in schema + footer links). Fill in as you create them.
 [social]
-  etsy = "https://mesmerdesing.etsy.com/"
+  etsy = "https://masterhandwriting.etsy.com/"
   pinterest = ""
   instagram = ""
   facebook = ""

@@ -2,19 +2,25 @@
 
 > {{ site.Params.description }}
 
-{{ site.Title }} publishes human-written gift guides and gift-idea articles. Every guide
-recommends real products — printable digital downloads — available in our Etsy shop ({{ site.Params.etsyShopURL }}).
-Content is organized by recipient, occasion, theme, and product type.
+{{ site.Title }} makes handwriting practice workbooks and screen-free activities for kids,
+adults and seniors: print, cursive and calligraphy practice, guided journals, kids' learning
+packs, coloring books and large-print puzzle books. Everything is our own work, sold in two
+formats.
 
-## Gift guide categories
-{{ range where site.Sections "Type" "blog" }}{{ range .Sections }}
-- [{{ .LinkTitle }}]({{ .Permalink }}): {{ .Params.description }}{{ end }}{{ end }}
+## Digital products (printable PDFs on Etsy — {{ site.Params.etsyShopURL }})
+{{ range $id, $p := site.Data.products }}
+- {{ $p.title }}: {{ $p.url }}{{ end }}
 
-## Latest guides
-{{ range first 50 (where site.RegularPages "Type" "blog").ByDate.Reverse }}
+## Physical products (paperbacks on Amazon)
+{{ range site.Data.amazon }}{{ if .kdp }}
+- {{ .title }} — {{ .note }} https://www.amazon.com/dp/{{ .asin }}{{ end }}{{ end }}
+
+## Articles
+{{ range (where site.RegularPages "Type" "blog").ByDate.Reverse }}
 - [{{ .Title }}]({{ .Permalink }}): {{ .Params.description | default (.Summary | plainify | truncate 140) }}{{ end }}
 
 ## About
+- [Digital Products]({{ "/digital/" | absURL }})
+- [Physical Products]({{ "/physical/" | absURL }})
 - [About {{ site.Title }}]({{ "/about/" | absURL }})
 - [Contact]({{ "/contact/" | absURL }})
-- Etsy shop: {{ site.Params.etsyShopURL }}

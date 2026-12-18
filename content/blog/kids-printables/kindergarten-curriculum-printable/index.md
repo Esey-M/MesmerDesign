@@ -68,6 +68,12 @@ any page as many times as you like, for as many children as you like.
 3. Print at 100% "actual size"; thicker paper (90-120 gsm) survives crayons and erasing
 4. Color the reward chart and print the certificate when they finish
 
+## Prefer a paperback?
+
+For a printed, bound option for ages 3–5, our letter-tracing paperback covers one letter-skill a day for 100 days.
+
+{{< amazon-grid ids="kdp-ready-for-school" >}}
+
 {{< cta text="Get the kindergarten readiness pack" id="kindergarten-readiness-curriculum" >}}
 
 Want a gentler, play-first start for a slightly older child? See our [kids handwriting workbook for ages 5-8](/blog/kids-printables/kids-handwriting-practice-workbook-ages-5-8/), focused purely on letters, first words, and a reward chart.

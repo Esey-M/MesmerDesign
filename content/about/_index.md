@@ -1,29 +1,35 @@
 ---
 title: "About MesmerDesign"
-description: "MesmerDesign is a small, independent design studio in the Netherlands making printable handwriting workbooks, journals and coloring pages — instant downloads."
+description: "MesmerDesign is a small, independent studio in the Netherlands making handwriting workbooks, coloring books and screen-free activities — printable and paperback."
 ---
 
 ## Hi, we're MesmerDesign 👋
 
 MesmerDesign is a small, independent design studio based in the **Netherlands**. We make
-**printable digital downloads** — handwriting practice workbooks for adults and kids,
-guided journals, coloring pages, kindergarten learning packs and baby shower games.
+**handwriting workbooks and offline activities** for kids, adults and seniors — print and
+cursive practice, calligraphy, guided journals, coloring books and large-print puzzles.
 
-We started this blog for one simple reason: gift shopping is hard, and most "best gift"
-lists are written by robots. Every guide here is **written by real people** who actually
-care whether the gift lands. When we recommend a product, it's something we designed
-ourselves — so you can read, decide, and order in one place.
+We believe a pencil and a good page are still one of the best ways to spend twenty minutes.
+Handwriting improves with short daily practice, kids learn their letters by tracing them, and
+coloring or a word search gives your eyes a break from the screen. Everything we make is built
+for that.
+
+### Two ways to get our books
+
+- **[Digital Products](/digital/)** — instant PDF downloads from our Etsy shop. Print at home,
+  as many times as you like.
+- **[Physical Products](/physical/)** — paperbacks printed and shipped by Amazon.
 
 ### What we believe in
 
-- **Meaning over clutter.** A gift should be used and loved, not stuffed in a drawer.
-- **Print at home.** Instant download, print as many copies as you need.
-- **Honest recommendations.** We tell you which pick is best for which person — including
-  the budget option.
+- **Little and often.** Ten minutes a day beats an hour once a month.
+- **Screens off.** Real paper, real pencils, real focus.
+- **Honest recommendations.** Our articles tell you which workbook fits which person —
+  including when the cheaper one is enough.
 
 ### Find us
 
-- 🛍️ [Our Etsy shop](https://mesmerdesing.etsy.com/)
+- 🛍️ [Our Etsy shop](https://masterhandwriting.etsy.com/)
 - ✉️ [Contact us](/contact/)
 
-Thanks for being here. We hope you find something worth giving.
+Thanks for being here.

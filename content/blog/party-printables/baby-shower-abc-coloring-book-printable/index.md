@@ -81,6 +81,6 @@ through. Ribbon through two punched holes turns the stack into a book in about a
 
 {{< cta text="Get the baby shower ABC book" id="baby-shower-abc-coloring-book" >}}
 
-Need more to fill the afternoon? Our [11-game baby shower bundle](/blog/party-printables/baby-shower-games-bundle-printable/) covers the rest of the table.
+Looking for more printables? Browse all our [digital products](/digital/).
 
 {{< faq >}}

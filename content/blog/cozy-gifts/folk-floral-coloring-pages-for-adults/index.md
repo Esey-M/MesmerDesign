@@ -84,8 +84,14 @@ the big open areas, which is where bold-and-easy designs really pay off.
 
 {{< amazon id="throw-blanket" >}}
 
+## Prefer a paperback?
+
+If you would rather color in a bound book, our adult coloring paperbacks are built around a daily habit — calm evenings, anxiety relief and nature.
+
+{{< amazon-grid ids="kdp-let-it-go, kdp-reconnect-nature, kdp-90-nights" >}}
+
 {{< cta text="Get the folk floral coloring book" id="folk-garden-coloring-book" >}}
 
-Building a whole cozy gift? See our [cozy gifts for people who have everything](/blog/cozy-gifts/cozy-gifts-for-people-who-have-everything/).
+Prefer a bound book? See our [paperback coloring books](/physical/).
 
 {{< faq >}}

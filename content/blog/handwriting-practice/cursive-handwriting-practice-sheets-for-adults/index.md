@@ -68,6 +68,12 @@ compare.
 3. Warm up with the four strokes, then work letter pages and join drills in order
 4. Rewrite your day-one sentence on day thirty and watch it flow
 
+## Prefer a paperback?
+
+No printer, or rather work in a bound book? The same step-by-step approach comes as a printed paperback, for adults and for teens.
+
+{{< amazon-grid ids="kdp-cursive-adults, kdp-cursive-teens" >}}
+
 {{< cta text="Get the cursive workbook" id="cursive-handwriting-workbook" >}}
 
 New to handwriting practice entirely? Start with the [neat print workbook](/blog/handwriting-practice/neat-handwriting-practice-sheets-for-adults/) first, add the [guided journal](/blog/handwriting-practice/handwriting-practice-guided-journal/) to make it a habit — or get [the complete 98-page bundle](/blog/handwriting-practice/handwriting-practice-workbook-bundle/) and take the whole path.

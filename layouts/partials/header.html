@@ -4,10 +4,8 @@
     <a class="brand-logo" href="{{ "/" | relURL }}" aria-label="{{ site.Title }} home">
       <span class="mark" aria-hidden="true">
         <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-          <rect x="3" y="8" width="18" height="4" rx="1"/>
-          <path d="M12 8v13"/>
-          <path d="M19 12v7a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-7"/>
-          <path d="M7.5 8a2.5 2.5 0 0 1 0-5A4.8 8 0 0 1 12 8a4.8 8 0 0 1 4.5-5 2.5 2.5 0 0 1 0 5"/>
+          <path d="M12 20h9"/>
+          <path d="M16.5 3.5a2.12 2.12 0 0 1 3 3L7 19l-4 1 1-4Z"/>
         </svg>
       </span>
       <span>{{ site.Title }}</span>
@@ -45,7 +43,7 @@
                   {{ end }}
                   <div class="mega-col mega-all">
                     <span class="mega-head">Explore</span>
-                    <a href="{{ "/blog/" | relURL }}">All gift guides →</a>
+                    <a href="{{ "/blog/" | relURL }}">All articles →</a>
                   </div>
                 </div>
               </div>
@@ -57,7 +55,6 @@
           {{ end }}
         {{ end }}
       </ul>
-      {{ with site.Params.etsyShopURL }}<a class="btn nav-cta" href="{{ . }}" rel="noopener" target="_blank">Shop on Etsy</a>{{ end }}
     </nav>
   </div>
 </header>

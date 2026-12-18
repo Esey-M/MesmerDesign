@@ -66,6 +66,12 @@ just ten minutes and a spot at the kitchen table.
 3. Ten minutes a day: warm up, trace, then try it on their own
 4. Color a star after each page, and print the certificate at the finish
 
+## Prefer a paperback?
+
+Want a book they can carry around? Our printed handwriting workbooks cover the same ages — one for 5–7 and one for 8–12.
+
+{{< amazon-grid ids="kdp-kids-5-7, kdp-kids-8-12" >}}
+
 {{< cta text="Get the kids handwriting workbook" id="kids-handwriting-workbook" >}}
 
 Getting ready for school in a bigger way? Pair it with our [101-page kindergarten readiness curriculum](/blog/kids-printables/kindergarten-curriculum-printable/) for letters, numbers, early math, and sight words all in one pack.

@@ -1,6 +1,6 @@
 ---
-title: "Gift Guides & Ideas"
-description: "Browse every MesmerDesign gift guide — organized by recipient, occasion, and style. Printable digital downloads you can buy on Etsy."
+title: "Articles: Handwriting & Offline Activities"
+description: "Guides to better handwriting, cursive and calligraphy practice, printable learning for kids, coloring and other screen-free activities."
 cascade:
   type: blog
 aliases:
@@ -64,6 +64,6 @@ aliases:
   - "/blog/teacher-appreciation-gifts/thank-you-for-being-part-of-my-story-mug/"
 ---
 
-Looking for a gift that actually means something? Every guide here is hand-picked
-and written by real people — no endless algorithmic lists. Each recommendation is
-a printable we designed ourselves, so you can read, decide, and buy in one place.
+Practical guides for better handwriting and time well spent offline: how to practise neat
+print and cursive, getting little ones ready for school, coloring for calm, and how to get the
+most out of every printable.

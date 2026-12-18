@@ -455,3 +455,120 @@ pet-hair-remover:
   search: "reusable pet hair remover roller"
   asin: "B00BAGTNAQ"
   image: "/img/amazon/pet-hair-remover.jpg"
+
+# ── Our own paperbacks (Amazon KDP, author "Mesmer") ──
+# Listed on /physical/. `kdp: true` + `group` drive that page. Covers are our
+# own artwork, self-hosted in static/img/books/ (allowed: it's our book).
+# Never show the Amazon price.
+kdp-cursive-adults:
+  kdp: true
+  group: handwriting
+  title: "The Cursive Handwriting Workbook for Adults"
+  note: "120 pages of guided practice — letters, joins, words and real-life writing, with a 30-day progress tracker."
+  asin: "B0HK2NTPF9"
+  image: "/img/books/cursive-workbook-adults.jpg"
+  search: "Cursive Handwriting Workbook for Adults 120 Pages Mesmer"
+kdp-cursive-teens:
+  kdp: true
+  group: handwriting
+  title: "Cursive Handwriting Workbook for Teens"
+  note: "Learn cursive step by step — letters, words, sentences and 32 inspirational quotes."
+  asin: "B0HJZYJ9Z5"
+  image: "/img/books/cursive-workbook-teens.jpg"
+  search: "Cursive Handwriting Workbook for Teens Mesmer"
+kdp-kids-5-7:
+  kdp: true
+  group: handwriting
+  title: "Handwriting Workbook for Kids Ages 5–7"
+  note: "120+ fun pages to trace letters, words and sentences and build neat writing skills."
+  asin: "B0HK6YLZNH"
+  image: "/img/books/kids-handwriting-ages-5-7.jpg"
+  search: "Handwriting Workbook for Kids Ages 5-7 Mesmer"
+kdp-kids-8-12:
+  kdp: true
+  group: handwriting
+  title: "Print Handwriting Practice for Kids Ages 8–12"
+  note: "120+ pages of amazing facts, jokes, riddles and writing prompts to improve penmanship."
+  asin: "B0HK5VP68V"
+  image: "/img/books/print-handwriting-ages-8-12.jpg"
+  search: "Print Handwriting Practice for Kids Ages 8-12 Mesmer"
+kdp-ready-for-school:
+  kdp: true
+  group: handwriting
+  title: "Ready for School in 100 Days"
+  note: "The complete letter tracing workbook for preschoolers ages 3–5."
+  asin: "B0HLY84GJK"
+  image: "/img/books/ready-for-school.jpg"
+  search: "Ready for School in 100 Days letter tracing workbook"
+kdp-brave-little-me:
+  kdp: true
+  group: kids
+  title: "Brave Little Me in 50 Days"
+  note: "A confidence-building coloring book for kids ages 4–8 — 50 affirmation pages."
+  asin: "B0HKL77PBJ"
+  image: "/img/books/brave-little-me.jpg"
+  search: "Brave Little Me in 50 Days coloring book"
+kdp-bible-activity:
+  kdp: true
+  group: kids
+  title: "The Complete 52-Week Bible Activity Book for Kids Ages 6–10"
+  note: "Word searches, mazes, coloring and quizzes — one week at a time."
+  asin: "B0HMSP4H4W"
+  image: "/img/books/bible-activity-book-kids.jpg"
+  search: "52-Week Bible Activity Book for Kids Ages 6-10"
+kdp-let-it-go:
+  kdp: true
+  group: coloring
+  title: "Let It Go in 30 Days"
+  note: "A coloring book for anxiety and overthinking — 30 soothing designs for adults."
+  asin: "B0HL96XN4D"
+  image: "/img/books/let-it-go.jpg"
+  search: "Let It Go in 30 Days coloring book anxiety"
+kdp-reconnect-nature:
+  kdp: true
+  group: coloring
+  title: "Reconnect with Nature in 60 Days"
+  note: "A grounding coloring book for adults — 60 calming nature designs, one for every day."
+  asin: "B0HKBXJJCX"
+  image: "/img/books/reconnect-with-nature.jpg"
+  search: "Reconnect with Nature in 60 Days coloring book"
+kdp-90-nights:
+  kdp: true
+  group: coloring
+  title: "90 Nights of Better Sleep"
+  note: "A bedtime coloring book for adults — 90 relaxing designs for three months of calm evenings."
+  asin: "B0HKMXSN7S"
+  image: "/img/books/90-nights-better-sleep.jpg"
+  search: "90 Nights of Better Sleep coloring book"
+kdp-healing-hearts:
+  kdp: true
+  group: coloring
+  title: "Healing Hearts"
+  note: "A gentle 40-day coloring journey through grief and loss."
+  asin: "B0HL78M12D"
+  image: "/img/books/healing-hearts.jpg"
+  search: "Healing Hearts 40 Day Coloring Journey Grief"
+kdp-easy-joy:
+  kdp: true
+  group: seniors
+  title: "The Big Book of Easy Joy"
+  note: "100 large-print coloring pages for seniors — simple, relaxing designs."
+  asin: "B0HLS82QT6"
+  image: "/img/books/big-book-of-easy-joy.jpg"
+  search: "Big Book of Easy Joy large print coloring seniors"
+kdp-sharp-mind:
+  kdp: true
+  group: seniors
+  title: "Sharp Mind in 100 Days"
+  note: "100 large-print word search puzzles for seniors to keep the brain active."
+  asin: "B0HNPK88M3"
+  image: "/img/books/sharp-mind-word-search.jpg"
+  search: "Sharp Mind in 100 Days large print word search"
+kdp-tigrinya-word-search:
+  kdp: true
+  group: seniors
+  title: "Tigrinya Word Search Puzzle Book — 2000 Words"
+  note: "Can you find all 2,000 Tigrinya words? A word search book in Tigrinya."
+  asin: "B0H3Z58GSH"
+  image: "/img/books/tigrinya-word-search.jpg"
+  search: "Tigrinya word search puzzle book 2000 words"

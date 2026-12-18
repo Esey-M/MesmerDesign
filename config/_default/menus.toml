@@ -1,142 +1,20 @@
 # ── Primary nav ──────────────────────────────────────────────────────────
-# Top level stays lean: "Gift Guides" opens a grouped mega-menu (its children
-# below), then a couple of flagship links + the Etsy CTA (added in the header
-# template). To add a new category later: add one [[main]] entry with
-# parent = "gift-guides" and a `group` param — no template changes needed.
+# Deliberately just two links (owner's call, 2026-12-18): what we sell, split
+# by format. Articles live in the footer and on the homepage.
 [[main]]
-  identifier = "gift-guides"
-  name = "Gift Guides"
-  pageRef = "/blog"
+  name = "Digital Products"
+  pageRef = "/digital"
   weight = 10
 
-# Mega-menu children, grouped by the `group` param (column order = weight order)
 [[main]]
-  name = "For Him"
-  pageRef = "/blog/gifts-for-him"
-  parent = "gift-guides"
-  weight = 10
-  [main.params]
-    group = "By recipient"
-
-[[main]]
-  name = "For Her"
-  pageRef = "/blog/gifts-for-her"
-  parent = "gift-guides"
-  weight = 11
-  [main.params]
-    group = "By recipient"
-
-[[main]]
-  name = "For Kids"
-  pageRef = "/blog/kids-printables"
-  parent = "gift-guides"
-  weight = 14
-  [main.params]
-    group = "By recipient"
-
-[[main]]
-  name = "Baby Shower"
-  pageRef = "/blog/party-printables"
-  parent = "gift-guides"
-  weight = 23
-  [main.params]
-    group = "By occasion"
-
-[[main]]
-  name = "Handwriting"
-  pageRef = "/blog/handwriting-practice"
-  parent = "gift-guides"
-  weight = 32
-  [main.params]
-    group = "By style"
-
-[[main]]
-  name = "Book Lovers"
-  pageRef = "/blog/book-lover-gifts"
-  parent = "gift-guides"
-  weight = 15
-  [main.params]
-    group = "By recipient"
-
-[[main]]
-  name = "Framing & Display"
-  pageRef = "/blog/framing-and-display"
-  parent = "gift-guides"
-  weight = 33
-  [main.params]
-    group = "By style"
-
-[[main]]
-  name = "Print Supplies"
-  pageRef = "/blog/craft-and-print-supplies"
-  parent = "gift-guides"
-  weight = 34
-  [main.params]
-    group = "By style"
-
-[[main]]
-  name = "Stocking Stuffers"
-  pageRef = "/blog/stocking-stuffers"
-  parent = "gift-guides"
-  weight = 24
-  [main.params]
-    group = "By occasion"
-
-[[main]]
-  name = "Housewarming"
-  pageRef = "/blog/housewarming-gifts"
-  parent = "gift-guides"
-  weight = 25
-  [main.params]
-    group = "By occasion"
-
-[[main]]
-  name = "Pet Parents"
-  pageRef = "/blog/pet-parent-gifts"
-  parent = "gift-guides"
-  weight = 16
-  [main.params]
-    group = "By recipient"
-
-[[main]]
-  name = "Cozy Gifts"
-  pageRef = "/blog/cozy-gifts"
-  parent = "gift-guides"
-  weight = 35
-  [main.params]
-    group = "By style"
-
-[[main]]
-  name = "Side Hustle"
-  pageRef = "/blog/side-hustle-guides"
-  parent = "gift-guides"
-  weight = 37
-  [main.params]
-    group = "By style"
-
-[[main]]
-  name = "Gift Wrapping"
-  pageRef = "/blog/gift-wrapping"
-  parent = "gift-guides"
-  weight = 36
-  [main.params]
-    group = "By style"
-
-# Flagship top-level links (shown beside Gift Guides)
-[[main]]
-  name = "Wall Art"
-  pageRef = "/blog/wall-art"
+  name = "Physical Products"
+  pageRef = "/physical"
   weight = 20
 
-[[main]]
-  name = "Handwriting"
-  pageRef = "/blog/handwriting-practice"
-  weight = 25
-
-[[main]]
-  name = "About"
-  pageRef = "/about"
-  weight = 30
+[[footer]]
+  name = "Articles"
+  pageRef = "/blog"
+  weight = 5
 
 [[footer]]
   name = "About"
