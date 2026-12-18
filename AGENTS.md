@@ -94,6 +94,10 @@ order", or "print-on-demand". "We design" is fine.
   (produces a doubled path that 404s).
 - Exception: Etsy's own corporate pages (e.g. `https://www.etsy.com/legal/privacy/`) stay on `www`.
 - UTM tags are appended automatically by `layouts/partials/func/etsy-url.html`.
+- **Repurposed listings keep their old URL slug — don't "fix" it.** `penmanship-for-adults` lives at
+  `/listing/4527562142/custom-dog-portrait-digital-download`: the owner turned the old dog-portrait
+  listing into the Penmanship for Adults workbook (2026-12-18). Judge a product by its title/image,
+  never by its URL slug.
 
 ### SEO titles: add `seoTitle` when `title` > ~45 chars
 - House style uses long, punchy titles as the H1. Search engines truncate `<title>` past ~60

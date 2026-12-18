@@ -152,3 +152,16 @@ handwriting-for-adults-100:
   recipients: [her, him, teen]
   occasions: [new-year, last-minute]
   product_types: [digital-download, printable, workbook]
+
+# NOTE: listing 4527562142 was repurposed from an old dog-portrait listing;
+# Etsy keeps the original URL slug. The product IS the penmanship workbook.
+penmanship-for-adults:
+  title: "Penmanship Practice Sheets for Adults, 70-Page Printable Workbook — Improve Messy Handwriting in 30 Days"
+  url: "https://masterhandwriting.etsy.com/listing/4527562142/custom-dog-portrait-digital-download"
+  price: "5,43"
+  image: "/img/products/penmanship-for-adults.jpg"
+  group: handwriting
+  themes: [handwriting, penmanship, self-improvement]
+  recipients: [her, him, teen]
+  occasions: [new-year, last-minute]
+  product_types: [digital-download, printable, workbook]
