@@ -572,3 +572,20 @@ kdp-gratitude-365:
   asin: "B0HM417X9Y"
   image: "/img/books/gratitude-365-days.jpg"
   search: "365 Days of Gratitude Journal Happier Mind Mesmer"
+
+# ── Handwriting & lettering supplies (used in handwriting articles) ──
+brush-pen-fudenosuke:
+  title: "Tombow Fudenosuke brush pens (hard + soft tip)"
+  note: "The beginner brush pen: a small, firm tip that's far easier to control than a big brush marker."
+  search: "Tombow Fudenosuke brush pen 2 pack hard soft"
+  asin: "B01M71S9DU"
+pencil-grips-kids:
+  title: "The Pencil Grip, 12-pack"
+  note: "A cheap fix for a fist grip — nudges small fingers into a comfortable tripod hold. Not for under-3s."
+  search: "The Pencil Grip original 12 count"
+  asin: "B001SN8HP8"
+gel-pens-everyday:
+  title: "Pilot G2 gel pens, 0.7 mm"
+  note: "Smooth, quick-drying everyday pen — a good default for handwriting practice once you move off pencil."
+  search: "Pilot G2 gel pens 0.7 black 4 pack"
+  asin: "B0030F32L6"

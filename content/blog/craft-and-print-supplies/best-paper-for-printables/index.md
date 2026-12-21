@@ -3,15 +3,17 @@ title: "What to Print Printables On: Paper Weights, Laminating, and the Reusable
 seoTitle: "Best Paper for Printables (Weights & Laminating)"
 description: "Which paper weight for which printable, whether you need a laminator, and the kit that makes a worksheet reusable."
 date: 2026-09-05
-lastmod: 2026-09-05
+lastmod: 2026-12-21
 draft: false
 author: "The MesmerDesign Team"
 themes: [printables, kids]
 recipients: [kids, teacher, mom]
 occasions: [back-to-school]
 product_types: [printable]
-keywords: ["best paper for printables", "cardstock weight guide", "laminating worksheets", "dry erase printables", "reusable handwriting sheets", "what paper for printable wall art"]
+keywords: ["best paper for printables", "cardstock weight guide", "laminating worksheets", "dry erase printables", "reusable handwriting sheets", "what paper for printable wall art", "best paper weight for paper chains", "handwriting practice paper"]
 faq:
+  - q: "What is the best paper weight for paper chains?"
+    a: "65 lb cardstock is the sweet spot: strong enough that the loops keep their shape and don't tear at the glue, but still easy for small hands to bend. Regular 20–24 lb copy paper works for a quick one-off chain; 110 lb is too stiff to loop neatly."
   - q: "What paper weight should I use for printables?"
     a: "Regular copy paper (20 lb) is fine for single-use activity sheets. Use 65 lb cardstock for anything a child will handle repeatedly, 110 lb for cards, signs, and party decor, and matte photo paper for printable wall art."
   - q: "Do I need a laminator?"
@@ -48,6 +50,22 @@ where a printable starts feeling like a bought product.
 
 **Matte photo paper** — for printable wall art. Matte over gloss every time: it hides
 fingerprints, doesn't glare under a lamp, and looks right behind glass.
+
+## Best paper weight for paper chains
+
+**65 lb cardstock** is the best all-round weight for paper chains. The loops hold a round shape,
+the glue or tape doesn't pull through, and children can still bend the strips easily. Plain
+**20–24 lb copy paper** works for a quick chain you'll throw away after the party, but the links
+crease and flatten. **110 lb cardstock** is too stiff — the strips crack instead of curving.
+Cut strips about 1 inch wide and 8–9 inches long (a US Letter page gives you eleven), and use
+colored cardstock so there's no printing needed at all.
+
+## Best paper for handwriting practice
+
+For handwriting sheets you'll write on with a pencil, ordinary **20–24 lb copy paper** is ideal —
+it's smooth and takes pencil well. Brush pens and markers need smoother, heavier paper (32 lb or
+light cardstock) or they bleed and fray the tip. For daily practice that a child repeats, print
+once on 65 lb cardstock and slide it into a dry-erase pocket (below).
 
 ## The reusable setup
 
