@@ -31,16 +31,6 @@
     {{ partial "disclosure-inline.html" . }}
   </div>
 
-  {{/* Taxonomy chips for crawl depth + discovery */}}
-  <div class="narrow">
-    <div class="chips">
-      {{ range $t := slice "themes" "recipients" "occasions" "product_types" }}
-        {{ range ($.GetTerms $t) }}
-          <a class="chip" href="{{ .Permalink }}">{{ .LinkTitle }}</a>
-        {{ end }}
-      {{ end }}
-    </div>
-  </div>
 </article>
 
 {{ partial "related.html" . }}

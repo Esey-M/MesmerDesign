@@ -9,6 +9,11 @@ enableEmoji = true
 summaryLength = 40
 timeZone = "Europe/Amsterdam"
 
+# Tag landing pages are switched off (2026-12-21): they were thin, near-duplicate
+# lists that diluted crawl budget. Taxonomies stay defined because [related]
+# uses them for "You might also like".
+disableKinds = ["taxonomy", "term"]
+
 # Pagination — keep listing pages light as the blog grows to 1000s of posts.
 [pagination]
   pagerSize = 24
@@ -21,7 +26,7 @@ timeZone = "Europe/Amsterdam"
   [permalinks.section]
     blog = "/blog/:sections[1:]/"
 
-# ── Taxonomies (cross-cutting facets → auto-generated landing pages) ───────
+# ── Taxonomies (used for related-post matching; no landing pages) ─────────
 [taxonomies]
   recipient    = "recipients"
   occasion     = "occasions"

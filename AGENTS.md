@@ -36,7 +36,7 @@ building the site.
   footer, "Quick answer" callout. Styles in `assets/css/main.css`.
 - Posts are page bundles: `content/blog/<category>/<slug>/index.md` (+ `cover.jpg`).
   Category `_index.md` = pillar page. Taxonomies `recipients`, `occasions`, `themes`,
-  `product_types` auto-generate landing pages.
+  `product_types` feed related-post matching only (no landing pages).
 - **All Etsy products live in `data/products.yaml`** (keyed by id, with `group`). **All Amazon
   products live in `data/amazon.yaml`** — the owner's KDP books (`kdp: true`, `asin`, `group`,
   `image` = our own cover in `static/img/books/`) plus a few companion supplies used in articles.
@@ -44,6 +44,10 @@ building the site.
   `{{</* amazon-grid ids="kdp-…" */>}}` (e.g. a "Prefer a paperback?" section).
 - KDP covers in `static/img/books/` are the owner's full cover files (`sips -Z 600`, JPG 85).
   The Tigrinya/Amharic books are intentionally **not** on the site (owner's call, 2026-12-18).
+- **Tag landing pages are off** (`disableKinds = ["taxonomy","term"]` in `hugo.toml`, 2026-12-21):
+  they were thin duplicates. Keep filling `themes`/`recipients`/… in front matter — `[related]` uses
+  them for "You might also like". Don't re-enable them or link to `/themes/…` URLs.
+  `layouts/404.html` catches old URLs (noindex).
 - Shortcodes in `layouts/shortcodes/`: `answer`, `product`, `product-grid`, `cta`, `faq`,
   `disclosure`, `amazon`, `amazon-grid`, `current-year`.
 - SEO/GEO is automatic per page: JSON-LD (BlogPosting, ItemList, FAQPage, BreadcrumbList,

@@ -27,7 +27,7 @@
 <link rel="canonical" href="{{ .Permalink }}">
 
 {{/* ── Robots ────────────────────────────────────────────── */}}
-{{- if or .Params.private (eq .Kind "taxonomy") }}
+{{- if or .Params.private (eq .Kind "taxonomy") (eq .Kind "404") }}
 <meta name="robots" content="noindex, follow">
 {{- else }}
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
