@@ -182,6 +182,14 @@ a file. Optional: price, description, who it's for.
    returns 200. Don't poll `api.github.com` repeatedly (60 req/hr unauthenticated).
 10. **Make the Pinterest pin** (section 4) — part of every publish, not a separate request.
 
+**How-to articles (SEO/GEO, since 2026-12-21)** — the main growth lever. Pick topics from Search
+Console queries + "how to…" research, not from products. Pattern (see
+`content/blog/handwriting-practice/how-to-improve-handwriting-as-an-adult/index.md`): `answer` block
+that fully answers the query → practical steps under question-style H2s → `product-grid` of the
+matching printables → "Prefer a paperback?" `amazon-grid` of matching `kdp-*` books → `cta` →
+internal links to sibling articles → `faq` → `### Sources` with real links for any research claim.
+Never invent statistics. Pin style for these: cover on top + title text (guide-pin style).
+
 A product can appear in many posts (round-ups via `featured_products` or
 `{{</* product-grid theme="…" */>}}`).
 
